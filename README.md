@@ -92,7 +92,7 @@ github-proxy-server -p 3000 --tokens <tokens.txt> --auth-username myuser --auth-
 After that, just make the requests to <http://localhost:3000> instead of <https://api.github.com>. For example:
 
 ```bash
-curl -s http://localhost:3000/users/hsborges-msr 2>&1
+curl -s http://localhost:3000/users/hsborges 2>&1
 ```
 
 ### Proxy Authentication
@@ -123,7 +123,7 @@ GPS_AUTH_USERNAME=myuser GPS_AUTH_PASSWORD=mypass github-proxy-server -p 3000 -t
 Then make authenticated requests:
 
 ```bash
-curl -s -u myuser:mypass http://localhost:3000/users/hsborges-msr 2>&1
+curl -s -u myuser:mypass http://localhost:3000/users/hsborges 2>&1
 ```
 
 **Note:** `/status` and `/status/` are small public health endpoints and return `{"status":"ok"}`.
