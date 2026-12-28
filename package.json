@@ -7,7 +7,7 @@
   },
   "packageManager": "yarn@1.22.22",
   "type": "module",
-  "repository": "git@github.com:hsborges-msr/github-proxy-server.git",
+  "repository": "git@github.com:hsborges/github-proxy-server.git",
   "author": "Hudson Silva Borges <hudsonsilbor@gmail.com>",
   "license": "MIT",
   "scripts": {

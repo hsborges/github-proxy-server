@@ -1,9 +1,9 @@
 # 🖥️ GitHub Proxy Server
 
-[![CI](https://github.com/hsborges-msr/github-proxy-server/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/hsborges-msr/github-proxy-server/actions/workflows/ci.yml)
-[![Coverage Status](https://coveralls.io/repos/github/hsborges-msr/github-proxy-server/badge.svg)](https://coveralls.io/github/hsborges-msr/github-proxy-server)
-[![GitHub version](https://badge.fury.io/gh/hsborges-msr%2Fgithub-proxy-server.svg)](https://badge.fury.io/gh/hsborges-msr%2Fgithub-proxy-server)
-![GitHub](https://img.shields.io/github/license/hsborges-msr/github-proxy-server)
+[![CI](https://github.com/hsborges/github-proxy-server/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/hsborges/github-proxy-server/actions/workflows/ci.yml)
+[![Coverage Status](https://coveralls.io/repos/github/hsborges/github-proxy-server/badge.svg)](https://coveralls.io/github/hsborges/github-proxy-server)
+[![GitHub version](https://badge.fury.io/gh/hsborges%2Fgithub-proxy-server.svg)](https://badge.fury.io/gh/hsborges%2Fgithub-proxy-server)
+![GitHub](https://img.shields.io/github/license/hsborges/github-proxy-server)
 
 <br/>
 
@@ -45,7 +45,7 @@
 First, you need to clone the repository:
 
 ```bash
-git clone https://github.com/hsborges-msr/github-proxy-server.git
+git clone https://github.com/hsborges/github-proxy-server.git
 ```
 
 Node.js >=24 and Yarn 1.22.22 are required. Then, install dependencies, build files, and run the server:
@@ -59,7 +59,7 @@ yarn start --help
 You can also build and run the Docker image directly:
 
 ```bash
-docker build -t github-proxy-server https://github.com/hsborges-msr/github-proxy-server.git#master
+docker build -t github-proxy-server https://github.com/hsborges/github-proxy-server.git#master
 docker run --rm -it github-proxy-server --help
 docker run --rm -p 3000:3000 -e GPS_AUTH_USERNAME=myuser -e GPS_AUTH_PASSWORD=mypass \
   github-proxy-server -t <access_token>
@@ -140,7 +140,7 @@ inbound `Host` header is never used for external URLs.
 
 **PyGithub limitation:** The proxy preserves response bodies unchanged. PyGithub clients configured
 with a custom `base_url` may therefore fail when paginating because GitHub API URLs embedded in
-JSON responses still point to `api.github.com` ([Issue #18](https://github.com/hsborges-msr/github-proxy-server/issues/18)).
+JSON responses still point to `api.github.com` ([Issue #18](https://github.com/hsborges/github-proxy-server/issues/18)).
 This behavior is intentional for transparent proxying; see the [PyGithub sample](samples/pygithub/README.md)
 for a smoke test.
 
